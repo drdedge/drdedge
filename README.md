@@ -7,6 +7,7 @@ I work on AI in private credit. Outside work I build things: fast solvers, finan
 | Project | What it is |
 |---|---|
 | [structchart](https://github.com/drdedge/entity_diagram_tool) | Corporate structure charts from data, exported as editable PowerPoint |
+| [agent-skills](https://github.com/drdedge/agent-skills) | Claude Code skills I've built: road-defect analysis, professional writing, a CV and application kit |
 | [Learning games](https://drdedge.github.io/clock-learning-app/) | Clocks, coins and fractions, in the browser |
 
 **Private, available to walk through on request:**
