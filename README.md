@@ -2,7 +2,7 @@
 
 I work on AI in private credit. Outside work I build things: fast solvers, finance tools, learning games and agent experiments.
 
-**More:** [dave-edgeley.uk](https://dave-edgeley.uk) · [LinkedIn](https://www.linkedin.com/in/davidedgeley/) · [Left to Solve](https://lefttosolve.com/a/drdedge)
+**More:** [dave-edgeley.uk](https://dave-edgeley.uk) · [Google Scholar](https://scholar.google.com/citations?user=j99-vIsAAAAJ) · [LinkedIn](https://www.linkedin.com/in/davidedgeley/) · [Left to Solve](https://lefttosolve.com/a/drdedge)
 
 | Project | What it is |
 |---|---|
